@@ -7,3 +7,4 @@ const country = {
     TimeZone: "UTC+1",
     InternetTLD: cg,
 };
+
